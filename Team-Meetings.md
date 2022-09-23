@@ -54,7 +54,8 @@ Attendees: Alan, Georgia, Jasmit, William, Leon, Shadi, Ryan Wong, Ryan Kim, Ali
 **Notes**
 * Worked on Phase 1 document
 * Split the work that needed to be done by each team member
-Here's the task breakdown: 
+* Here's the task breakdown: 
+
 - Create repo: Alan
 - Update readme: Leon
 - Meetings documentation in wiki: Jo 
