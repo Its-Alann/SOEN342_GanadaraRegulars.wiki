@@ -25,7 +25,7 @@ Attendees:All members minus Shadi, Léon Zhang, William Chong
 * Found some e-learning websites to evaluate: Kumon, Superprof (The tutoring community), Learn To be, Khan Academy, Udemy, E-pal
    * Found some features that each site had
    * Found missing features of those sites and things to make better
-
+   * Discussed features to add
 **Action Items**
 1. Commit own section on Github
 
