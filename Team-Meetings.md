@@ -36,7 +36,7 @@ Next meeting: 09 22 2022 / 7:00PM / Discord
 
 ***
 
-## 22 09 2022
+## September 22 2022
 Time: 7:00 PM
 
 Place: ONLINE, discord
