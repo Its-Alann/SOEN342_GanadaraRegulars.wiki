@@ -4,29 +4,33 @@ These are the meetings that were held for Sprint 1.
 
 - [DD MM YYYY](https://github.com/Its-Alann/SOEN342_GanadaraRegulars/wiki/_new#dd-mm-yyy)
 
-## DD MM YYY
-Time: 12:00 PM
+## 22 09 2022
+Time: 10:00 AM
 
-Place:
+Place: IN PERSON, Library 4TH FLOOR
 
-Attendees:
+Attendees:All members minus Shadi, Léon Zhang, William Chong
 
 **Agenda**
 
 **Last Meeting Follow-up**
-- N\A
+- This is the first meeting
 
 **Decisions**
-* N/A
+* We will split project based on features and a team works for their own component of the project
 
 **Notes**
-* N/A
+* Discussing requirements for Phase 1, what to submit
+* Worked on the ReadMe file.
+* Found some e-learning websites to evaluate: Kumon, Superprof (The tutoring community), Learn To be, Khan Academy, Udemy, E-pal
+   * Found some features that each site had
+   * Found missing features of those sites and things to make better
 
 **Action Items**
-1. N/A
+1. Commit own section on Github
 
 **Next Week's Agenda**
 
-Next meeting: MM DD 2022 / 12:00PM / Place
+Next meeting: 09 22 2022 / 7:00PM / Discord
 
 ***
