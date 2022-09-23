@@ -26,6 +26,7 @@ Attendees:All members minus Shadi, Léon Zhang, William Chong
    * Found some features that each site had
    * Found missing features of those sites and things to make better
    * Discussed features to add
+
 **Action Items**
 1. Commit own section on Github
 
