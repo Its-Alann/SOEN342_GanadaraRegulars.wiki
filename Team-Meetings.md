@@ -2,9 +2,9 @@
 
 These are the meetings that were held for Sprint 1.
 
-- [DD MM YYYY](https://github.com/Its-Alann/SOEN342_GanadaraRegulars/wiki/_new#dd-mm-yyy)
+- [September 22 2022](https://github.com/Its-Alann/SOEN342_GanadaraRegulars/wiki/_new#dd-mm-yyy)
 
-## 22 09 2022
+## September 22 2022
 Time: 10:00 AM
 
 Place: IN PERSON, Library 4TH FLOOR
