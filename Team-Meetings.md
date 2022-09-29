@@ -77,3 +77,32 @@ Attendees: Alan, Georgia, Jasmit, William, Leon, Shadi, Ryan Wong, Ryan Kim, Ali
 Next meeting: TBD
 
 ***
+
+## September 27 2022
+Time: 10:30 AM
+
+Place: IN PERSON, Library 4TH FLOOR
+
+Attendees: Alan, Georgia, Leon, Ryan Wong, Ryan Kim, Alice
+
+**Agenda**
+
+**Last Meeting Follow-up**
+- Continued to work on the Phase 1 document
+
+**Decisions**
+* No major decisions were made in this meeting
+
+**Notes**
+* Went over phase I document and revised everyone’s part
+* Worked on writing the elicitation techniques
+   * Discussed and wrote down a text of our system as-is and system to- be
+
+**Action Items**
+1. Complete Phase I document
+
+**Next Week's Agenda**
+
+Next meeting: TBD
+
+***
