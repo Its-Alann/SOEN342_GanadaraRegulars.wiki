@@ -106,3 +106,35 @@ Attendees: Alan, Georgia, Leon, Ryan Wong, Ryan Kim, Alice
 Next meeting: TBD
 
 ***
+
+# Sprint 2 Minutes Meeting
+
+These are the meetings that were held for Sprint 2.
+
+## October 25, 2022
+Time: 10:40 AM
+
+Place: IN PERSON, Library 5TH FLOOR
+
+Attendees: Everyone, TA
+
+**Agenda**
+
+**Last Meeting Follow-up**
+- Work on Vision Document
+
+**Decisions**
+* No major decisions were made in this meeting
+
+**Notes**
+* Q&A meeting with user of our system (TA)
+* Discussed features needing to add to Vision Document
+
+**Action Items**
+1. Complete Vision document
+
+**Next Week's Agenda**
+
+Next meeting: TBD
+
+***
